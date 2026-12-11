@@ -1,0 +1,11 @@
+analysis,outer_fold,train,test,dropped
+couple_primary,0,2475,202,1402
+couple_primary,1,2547,180,1352
+couple_primary,2,2609,164,1306
+couple_primary,3,2692,145,1242
+couple_primary,4,2739,134,1206
+couple_imputation_sensitivity,0,2537,207,1440
+couple_imputation_sensitivity,1,2630,180,1374
+couple_imputation_sensitivity,2,2670,170,1344
+couple_imputation_sensitivity,3,2735,154,1295
+couple_imputation_sensitivity,4,2825,134,1225

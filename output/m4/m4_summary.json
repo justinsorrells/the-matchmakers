@@ -1,0 +1,151 @@
+{
+  "comparison": [
+    {
+      "average_precision_permutation_p_value": 0.0709645177,
+      "average_precision_shuffled_null_mean": 0.1851586647,
+      "difference_lower_95": null,
+      "difference_upper_95": null,
+      "difference_vs_logistic_roc_auc": null,
+      "interval_entirely_above_zero": false,
+      "label": "L2 logistic (Milestone 3)",
+      "mean_wave_all_positive_f1": 0.2880137979,
+      "mean_wave_average_precision": 0.1957076693,
+      "mean_wave_brier_score": 0.1414251851,
+      "mean_wave_log_loss": 0.4566229037,
+      "mean_wave_majority_negative_f1": 0.0,
+      "mean_wave_model_f1": 0.2888776541,
+      "mean_wave_roc_auc_minus_0_5": 0.0194039136,
+      "mean_wave_training_prevalence_brier_score": 0.1416298627,
+      "mean_wave_training_prevalence_log_loss": 0.4574272634,
+      "model": "logistic",
+      "roc_auc_lower_95": -0.0072736332,
+      "roc_auc_upper_95": 0.0469795741,
+      "small_wave_sensitivity_mean_roc_auc_minus_0_5": 0.0262358153,
+      "waves_below_chance": 10,
+      "waves_better_than_logistic": null
+    },
+    {
+      "average_precision_permutation_p_value": 0.0164917541,
+      "average_precision_shuffled_null_mean": 0.1823983545,
+      "difference_lower_95": -0.0286558557,
+      "difference_upper_95": 0.0384468312,
+      "difference_vs_logistic_roc_auc": 0.0043398016,
+      "interval_entirely_above_zero": false,
+      "label": "Decision tree",
+      "mean_wave_all_positive_f1": 0.2880137979,
+      "mean_wave_average_precision": 0.1966742639,
+      "mean_wave_brier_score": 0.1414932695,
+      "mean_wave_log_loss": 0.4568597386,
+      "mean_wave_majority_negative_f1": 0.0,
+      "mean_wave_model_f1": 0.2908872782,
+      "mean_wave_roc_auc_minus_0_5": 0.0237437153,
+      "mean_wave_training_prevalence_brier_score": 0.1416298627,
+      "mean_wave_training_prevalence_log_loss": 0.4574272634,
+      "model": "tree",
+      "roc_auc_lower_95": -0.0004351365,
+      "roc_auc_upper_95": 0.0483840695,
+      "small_wave_sensitivity_mean_roc_auc_minus_0_5": 0.0109234071,
+      "waves_below_chance": 9,
+      "waves_better_than_logistic": 11.0
+    },
+    {
+      "average_precision_permutation_p_value": 0.1244377811,
+      "average_precision_shuffled_null_mean": 0.1851285767,
+      "difference_lower_95": -0.0255488516,
+      "difference_upper_95": 0.0255004866,
+      "difference_vs_logistic_roc_auc": -0.0002513265,
+      "interval_entirely_above_zero": true,
+      "label": "Random forest",
+      "mean_wave_all_positive_f1": 0.2880137979,
+      "mean_wave_average_precision": 0.1937004407,
+      "mean_wave_brier_score": 0.1416054444,
+      "mean_wave_log_loss": 0.4572635497,
+      "mean_wave_majority_negative_f1": 0.0,
+      "mean_wave_model_f1": 0.2859781518,
+      "mean_wave_roc_auc_minus_0_5": 0.0191525872,
+      "mean_wave_training_prevalence_brier_score": 0.1416298627,
+      "mean_wave_training_prevalence_log_loss": 0.4574272634,
+      "model": "forest",
+      "roc_auc_lower_95": 0.000945856,
+      "roc_auc_upper_95": 0.0370666651,
+      "small_wave_sensitivity_mean_roc_auc_minus_0_5": 0.0195764707,
+      "waves_below_chance": 7,
+      "waves_better_than_logistic": 10.0
+    }
+  ],
+  "contract": {
+    "calibration": "CalibratedClassifierCV(method='sigmoid', ensemble=True) on precomputed GroupKFold(n_splits=5, shuffle=False) wave splits inside each training set",
+    "class_weight": null,
+    "features": [
+      "attractive",
+      "sincere",
+      "intelligence",
+      "funny",
+      "ambition"
+    ],
+    "forest_grid": {
+      "max_depth": [
+        3,
+        5
+      ],
+      "max_features": "sqrt",
+      "min_samples_leaf": [
+        5,
+        10,
+        25
+      ],
+      "n_estimators": 500,
+      "random_state": 4622
+    },
+    "inner_validation": "GroupKFold(n_splits=5, shuffle=False) over training waves",
+    "not_rerun": "one-sided-row and wave-12 exclusions do not apply to Milestone 4",
+    "outer_validation": "leave-one-wave-out",
+    "participants": 542,
+    "rows": 8273,
+    "scaling": "none for tree and forest",
+    "threshold": "calibrated inner OOF F1; at-least rule; highest threshold wins ties",
+    "tie_rule": "shallower depth, then larger min_samples_leaf, then lexical order",
+    "tree_grid": {
+      "max_depth": [
+        2,
+        3,
+        4
+      ],
+      "min_samples_leaf": [
+        10,
+        25,
+        50
+      ]
+    },
+    "tuning_score": "uncalibrated mean per-wave inner OOF ROC AUC",
+    "waves": 21
+  },
+  "milestone": 4,
+  "resampling": {
+    "cluster": "whole wave; identical wave draws for every model (paired)",
+    "resamples": 10000,
+    "seed": 4623,
+    "small_waves_excluded_in_sensitivity": [
+      6,
+      18,
+      20
+    ]
+  },
+  "selected_parameters_by_outer_wave": {
+    "forest": {
+      "max_depth=3, min_samples_leaf=10": 1,
+      "max_depth=3, min_samples_leaf=25": 2,
+      "max_depth=3, min_samples_leaf=5": 3,
+      "max_depth=5, min_samples_leaf=10": 5,
+      "max_depth=5, min_samples_leaf=5": 10
+    },
+    "tree": {
+      "max_depth=2, min_samples_leaf=50": 5,
+      "max_depth=3, min_samples_leaf=25": 1,
+      "max_depth=3, min_samples_leaf=50": 1,
+      "max_depth=4, min_samples_leaf=10": 6,
+      "max_depth=4, min_samples_leaf=25": 2,
+      "max_depth=4, min_samples_leaf=50": 6
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "analysis": "descriptive interpretation tables promised in the proposal",
+  "artifacts": [
+    "actor_coefficients_by_outer_wave.csv",
+    "actor_coefficient_summary.csv",
+    "actor_coefficient_plot.png",
+    "core_rating_correlations.csv",
+    "core_rating_means_by_outcome.csv",
+    "match_prevalence_by_gender_and_dates.csv",
+    "interpretation_manifest.json"
+  ],
+  "coefficient_refit": {
+    "max_abs_score_difference_vs_m3": 1.1102230246251565e-15,
+    "source": "Milestone 3 stored selected C per outer wave",
+    "tolerance": 1e-06
+  },
+  "environment": {
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "python": "3.14.5",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "frozen_input_sha256": {
+    "analysis/data_audit.py": "1d4cc4ead80ed8f8494cf7b27c39938bbf8cab06003d35b5106900c60839fbda",
+    "output/audit/v5/couple_fold_membership.csv": "eca04690aad516b1a1f614edf877880eb2bdd70d3641449af370ec434e41bd6f",
+    "output/audit/v5/data_audit.json": "467da507d6bc6a5225e687ef15ed61eb69782f20cc00c7c3bd17529d7e414afa",
+    "output/audit/v5/one_sided_rows.csv": "349ac0e9145a30849d72b1b6ffa23a300b39992ce8ceffcbc1f2b521328ed7f9",
+    "output/audit/v5/participant_assignments.csv": "8c0176bf485565312e481dbd97c24e15f7586df68636be7b920ebc7426aa9e9e",
+    "output/audit/v5/prohibited_features.json": "178f7d706d45b6d17eaa85b07aa73cf327f33e5a35ad8fa0efefe515378a0ec7",
+    "output/audit/v5/reciprocal_pairs.csv": "377126fbde998feb8fb51853d3cb3d2cfcff7b05ea2b1c0a3fb69b0a80637b16",
+    "output/docx/The_Matchmakers_Project_Charter.docx": "7562981ddbf203a9e31b1d96dbb5694f7a931eed1c79d01f0f1900210c1cb8ee",
+    "speeddating.arff": "121ad0ca93e82c21964709bdcea222119a362cfdd8f4c38d1f010bc830dda38a"
+  },
+  "milestone_3_input_sha256": {
+    "output/m3/actor_metrics_by_wave.csv": "07896bac73234377ca4f822b21427a36f87f5dbc81781e8687229fd042b01d12",
+    "output/m3/actor_outer_predictions.csv": "9f6aab8bea9bea06f767038dfb941115c5e1f2292650cb898f2cc75173ad35dd"
+  }
+}

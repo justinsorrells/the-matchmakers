@@ -1,0 +1,6 @@
+feature,mean_on_matched_dates,mean_on_unmatched_dates,difference,matched_rows,unmatched_rows,participant_spearman_with_match_rate,note
+attractive,7.199851961509992,7.062265241259752,0.13758672025024055,1351,6922,0.07843957806904989,row means weight people by dates; Spearman pools waves and is not wave-adjusted
+sincere,8.288675055514434,8.296157180005778,-0.007482124491344777,1351,6922,-0.002091794314184209,row means weight people by dates; Spearman pools waves and is not wave-adjusted
+intelligence,7.885270170244263,7.669170759895984,0.21609941034827962,1351,6922,0.08797497812384175,row means weight people by dates; Spearman pools waves and is not wave-adjusted
+funny,8.414507772020725,8.401906963305404,0.012600808715321321,1351,6922,-0.001851632502774086,row means weight people by dates; Spearman pools waves and is not wave-adjusted
+ambition,7.621021465581051,7.570066454781855,0.05095501079919629,1351,6922,0.006737988824161616,row means weight people by dates; Spearman pools waves and is not wave-adjusted

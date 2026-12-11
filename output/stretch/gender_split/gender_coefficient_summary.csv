@@ -1,0 +1,11 @@
+gender,feature,mean,minimum,maximum,outer_fits,note
+female,attractive,0.08757152235306624,0.06818932409305305,0.15423259599889386,21,descriptive only; mean and range across the 21 LOWO outer fits
+male,attractive,0.022824069838138974,-0.007980742983354775,0.06481666315396663,21,descriptive only; mean and range across the 21 LOWO outer fits
+female,sincere,-0.03847792810525153,-0.06170334781031921,0.026791524934667483,21,descriptive only; mean and range across the 21 LOWO outer fits
+male,sincere,-0.024227193415343354,-0.05357767120455515,0.0007257281914032397,21,descriptive only; mean and range across the 21 LOWO outer fits
+female,intelligence,0.042262083047732504,0.013435576654274426,0.0622909517975647,21,descriptive only; mean and range across the 21 LOWO outer fits
+male,intelligence,0.21342922309662815,0.1590878624585435,0.27208519988443897,21,descriptive only; mean and range across the 21 LOWO outer fits
+female,funny,-0.036898003850830995,-0.07755321521833983,-0.003440769815574409,21,descriptive only; mean and range across the 21 LOWO outer fits
+male,funny,-0.023246107053730196,-0.04056542904512551,0.005771902741025621,21,descriptive only; mean and range across the 21 LOWO outer fits
+female,ambition,-0.10938939105888743,-0.14508797175396113,-0.07302527676688694,21,descriptive only; mean and range across the 21 LOWO outer fits
+male,ambition,0.06874568606788556,0.02944071833965501,0.1366404604948328,21,descriptive only; mean and range across the 21 LOWO outer fits

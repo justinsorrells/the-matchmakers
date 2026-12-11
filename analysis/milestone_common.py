@@ -1,4 +1,4 @@
-"""Shared, contract-enforcing utilities for Matchmakers milestones 2 and 3."""
+"""Shared, contract-enforcing utilities for Matchmakers milestones 2 through 4."""
 
 from __future__ import annotations
 
@@ -20,6 +20,7 @@ RAW_DATA = ROOT / "speeddating.arff"
 AUDIT_V5 = ROOT / "output" / "audit" / "v5"
 M2_OUTPUT = ROOT / "output" / "m2"
 M3_OUTPUT = ROOT / "output" / "m3"
+M4_OUTPUT = ROOT / "output" / "m4"
 
 PINNED_VERSIONS = {
     "python": "3.14.5",

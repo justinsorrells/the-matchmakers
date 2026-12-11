@@ -1,0 +1,301 @@
+{
+  "core_imputation": {
+    "actor_average_precision": {
+      "null_at_least_observed": 20,
+      "null_mean": 0.18812582397829858,
+      "observed_mean_wave_average_precision": 0.20752815293655724,
+      "observed_minus_null_mean": 0.019402328958258663,
+      "p_value": 0.010494752623688156,
+      "permutations": 2000,
+      "seed": 4624
+    },
+    "actor_mean_wave_roc_auc_minus_0_5": {
+      "analysis": "core_imputation",
+      "cluster": "whole wave",
+      "estimate": 0.02538440897244804,
+      "lower_95_percentile": -0.003638141661213233,
+      "metric": "actor_mean_wave_roc_auc_minus_0_5",
+      "resamples": 10000,
+      "seed": 4623,
+      "upper_95_percentile": 0.056591249061605224,
+      "waves": 21
+    },
+    "actor_probability": {
+      "mean_wave_brier_score": 0.14324944868662204,
+      "mean_wave_log_loss": 0.46081332088210286,
+      "mean_wave_training_prevalence_brier_score": 0.14357538086421692,
+      "mean_wave_training_prevalence_log_loss": 0.46212334848378134
+    },
+    "allowlist": "core_imputation_sensitivity",
+    "median_imputation_from_training_rows": true,
+    "participant": {
+      "deviance_identity_absolute_difference": 9.769962616701378e-15,
+      "equal_participant_mean_brier_improvement": 0.00011197763625890853,
+      "intervals": {
+        "participant_equal_weight_brier_improvement": {
+          "analysis": "core_imputation",
+          "cluster": "whole wave",
+          "estimate": 0.00011197763625890853,
+          "lower_95_percentile": -0.0005704882467868859,
+          "metric": "participant_equal_weight_brier_improvement",
+          "resamples": 10000,
+          "seed": 4623,
+          "upper_95_percentile": 0.0008249948532685576,
+          "waves": 21
+        },
+        "participant_mean_wave_spearman": {
+          "analysis": "core_imputation",
+          "cluster": "whole wave",
+          "estimate": 0.06278303991877746,
+          "lower_95_percentile": -0.028868330374955974,
+          "metric": "participant_mean_wave_spearman",
+          "resamples": 10000,
+          "seed": 4623,
+          "upper_95_percentile": 0.15780174593246504,
+          "waves": 21
+        },
+        "participant_sum_deviance_improvement": {
+          "analysis": "core_imputation",
+          "cluster": "whole wave",
+          "estimate": 1.7403193867748756,
+          "lower_95_percentile": -35.446281072808084,
+          "metric": "participant_sum_deviance_improvement",
+          "resamples": 10000,
+          "seed": 4623,
+          "upper_95_percentile": 33.22033935069354,
+          "waves": 21
+        }
+      },
+      "mean_wave_spearman": 0.06278303991877746,
+      "participants": 551,
+      "spearman_eligible_waves": 21,
+      "spearman_excluded_waves": 0,
+      "sum_participant_deviance_improvement": 1.7403193867748756,
+      "twice_summed_row_log_loss_improvement": 1.7403193867748854
+    },
+    "participants": 551,
+    "rows": 8378,
+    "waves": 21
+  },
+  "couple_imputation_sensitivity": {
+    "lower_95_percentile": -0.06764175648623795,
+    "pairs": 4184,
+    "permutation_null_at_least_observed": 1057,
+    "permutation_null_mean_roc_auc": 0.502907867854476,
+    "permutation_p_value": 0.5287356321839081,
+    "permutation_rule": "pair scores shuffled among test couples within each wave",
+    "permutation_seed": 4624,
+    "permutations": 2000,
+    "pooled_roc_auc_minus_0_5": 0.0016437816311292153,
+    "resamples": 10000,
+    "resampling_cluster": "whole waves of test couples",
+    "resampling_seed": 4623,
+    "test_couples": 845,
+    "test_matches": 136,
+    "upper_95_percentile": 0.07671841191962375
+  },
+  "couple_primary": {
+    "lower_95_percentile": -0.07782931614087699,
+    "pairs": 4079,
+    "permutation_null_at_least_observed": 1282,
+    "permutation_null_mean_roc_auc": 0.500747064803883,
+    "permutation_p_value": 0.6411794102948526,
+    "permutation_rule": "pair scores shuffled among test couples within each wave",
+    "permutation_seed": 4624,
+    "permutations": 2000,
+    "pooled_roc_auc_minus_0_5": -0.009046088591543155,
+    "resamples": 10000,
+    "resampling_cluster": "whole waves of test couples",
+    "resampling_seed": 4623,
+    "test_couples": 825,
+    "test_matches": 132,
+    "upper_95_percentile": 0.070715969824014
+  },
+  "expectation": {
+    "bootstrap": false,
+    "mean_difference": 0.004540124284099789,
+    "minimum_attainable_p_value": 0.03125,
+    "per_wave_roc_auc_differences": {
+      "1": 0.0327255726975223,
+      "2": 0.025084128307245712,
+      "3": -0.05608974358974356,
+      "4": -0.006949806949806958,
+      "5": 0.02793047095528145
+    },
+    "rows": 1800,
+    "sign_flip_p_value_one_sided": 0.4375,
+    "waves": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "milestone": 5,
+  "new_actor": {
+    "cluster": "participants resampled within each wave",
+    "lower_95_percentile": -0.01025589194671666,
+    "pooled_oof_roc_auc_minus_0_5": 0.01415294587398841,
+    "resamples": 10000,
+    "rows": 8273,
+    "seed": 4623,
+    "upper_95_percentile": 0.03844787530337287
+  },
+  "without_one_sided": {
+    "actor_average_precision": {
+      "null_at_least_observed": 54,
+      "null_mean": 0.1859336963618714,
+      "observed_mean_wave_average_precision": 0.20014624358381147,
+      "observed_minus_null_mean": 0.01421254722194007,
+      "p_value": 0.027486256871564217,
+      "permutations": 2000,
+      "seed": 4624
+    },
+    "actor_mean_wave_roc_auc_minus_0_5": {
+      "analysis": "without_one_sided",
+      "cluster": "whole wave",
+      "estimate": 0.020794698938062142,
+      "lower_95_percentile": -0.0052415311334452095,
+      "metric": "actor_mean_wave_roc_auc_minus_0_5",
+      "resamples": 10000,
+      "seed": 4623,
+      "upper_95_percentile": 0.047840571754216875,
+      "waves": 21
+    },
+    "actor_probability": {
+      "mean_wave_brier_score": 0.14190265122916984,
+      "mean_wave_log_loss": 0.4577621872288731,
+      "mean_wave_training_prevalence_brier_score": 0.14214023102393644,
+      "mean_wave_training_prevalence_log_loss": 0.45867018622772526
+    },
+    "allowlist": "core",
+    "median_imputation_from_training_rows": false,
+    "participant": {
+      "deviance_identity_absolute_difference": 1.0658141036401503e-14,
+      "equal_participant_mean_brier_improvement": 0.0001224860176273999,
+      "intervals": {
+        "participant_equal_weight_brier_improvement": {
+          "analysis": "without_one_sided",
+          "cluster": "whole wave",
+          "estimate": 0.0001224860176273999,
+          "lower_95_percentile": -0.00042852471344380176,
+          "metric": "participant_equal_weight_brier_improvement",
+          "resamples": 10000,
+          "seed": 4623,
+          "upper_95_percentile": 0.000749112203753155,
+          "waves": 21
+        },
+        "participant_mean_wave_spearman": {
+          "analysis": "without_one_sided",
+          "cluster": "whole wave",
+          "estimate": 0.049924544062369056,
+          "lower_95_percentile": -0.03589650289104389,
+          "metric": "participant_mean_wave_spearman",
+          "resamples": 10000,
+          "seed": 4623,
+          "upper_95_percentile": 0.13917997547452718,
+          "waves": 21
+        },
+        "participant_sum_deviance_improvement": {
+          "analysis": "without_one_sided",
+          "cluster": "whole wave",
+          "estimate": -0.6740236143929508,
+          "lower_95_percentile": -38.17689969754474,
+          "metric": "participant_sum_deviance_improvement",
+          "resamples": 10000,
+          "seed": 4623,
+          "upper_95_percentile": 31.553290299130175,
+          "waves": 21
+        }
+      },
+      "mean_wave_spearman": 0.049924544062369056,
+      "participants": 542,
+      "spearman_eligible_waves": 21,
+      "spearman_excluded_waves": 0,
+      "sum_participant_deviance_improvement": -0.6740236143929508,
+      "twice_summed_row_log_loss_improvement": -0.6740236143929401
+    },
+    "participants": 542,
+    "rows": 8263,
+    "waves": 21
+  },
+  "without_wave_12": {
+    "actor_average_precision": {
+      "null_at_least_observed": 180,
+      "null_mean": 0.18870496288586716,
+      "observed_mean_wave_average_precision": 0.19900557456436857,
+      "observed_minus_null_mean": 0.010300611678501409,
+      "p_value": 0.09045477261369315,
+      "permutations": 2000,
+      "seed": 4624
+    },
+    "actor_mean_wave_roc_auc_minus_0_5": {
+      "analysis": "without_wave_12",
+      "cluster": "whole wave",
+      "estimate": 0.02172763097622612,
+      "lower_95_percentile": -0.004484949539271746,
+      "metric": "actor_mean_wave_roc_auc_minus_0_5",
+      "resamples": 10000,
+      "seed": 4623,
+      "upper_95_percentile": 0.04968302435869957,
+      "waves": 20
+    },
+    "actor_probability": {
+      "mean_wave_brier_score": 0.1434441987891109,
+      "mean_wave_log_loss": 0.4613964167058778,
+      "mean_wave_training_prevalence_brier_score": 0.1437122845419554,
+      "mean_wave_training_prevalence_log_loss": 0.46241123258972266
+    },
+    "allowlist": "core",
+    "median_imputation_from_training_rows": false,
+    "participant": {
+      "deviance_identity_absolute_difference": 3.552713678800501e-15,
+      "equal_participant_mean_brier_improvement": 0.0001448058509136501,
+      "intervals": {
+        "participant_equal_weight_brier_improvement": {
+          "analysis": "without_wave_12",
+          "cluster": "whole wave",
+          "estimate": 0.0001448058509136501,
+          "lower_95_percentile": -0.0004615012776313834,
+          "metric": "participant_equal_weight_brier_improvement",
+          "resamples": 10000,
+          "seed": 4623,
+          "upper_95_percentile": 0.0008124529281885381,
+          "waves": 20
+        },
+        "participant_mean_wave_spearman": {
+          "analysis": "without_wave_12",
+          "cluster": "whole wave",
+          "estimate": 0.05218308590983771,
+          "lower_95_percentile": -0.03626660097648711,
+          "metric": "participant_mean_wave_spearman",
+          "resamples": 10000,
+          "seed": 4623,
+          "upper_95_percentile": 0.14752891877677574,
+          "waves": 20
+        },
+        "participant_sum_deviance_improvement": {
+          "analysis": "without_wave_12",
+          "cluster": "whole wave",
+          "estimate": 0.052790011404223236,
+          "lower_95_percentile": -40.243483611156115,
+          "metric": "participant_sum_deviance_improvement",
+          "resamples": 10000,
+          "seed": 4623,
+          "upper_95_percentile": 34.51409670352346,
+          "waves": 20
+        }
+      },
+      "mean_wave_spearman": 0.05218308590983771,
+      "participants": 514,
+      "spearman_eligible_waves": 20,
+      "spearman_excluded_waves": 0,
+      "sum_participant_deviance_improvement": 0.052790011404223236,
+      "twice_summed_row_log_loss_improvement": 0.05279001140421968
+    },
+    "participants": 514,
+    "rows": 7881,
+    "waves": 20
+  }
+}

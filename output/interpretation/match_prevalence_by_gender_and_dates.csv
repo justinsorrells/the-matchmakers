@@ -1,0 +1,7 @@
+table,group,rows,participants,match_rate
+date_prevalence_by_gender,female,4184,274,0.16491395793499045
+date_prevalence_by_gender,male,4194,277,0.16452074391988555
+participant_match_rate_by_number_of_dates,5-9,554,77,0.17089259946402802
+participant_match_rate_by_number_of_dates,10-14,1552,140,0.1893877551020408
+participant_match_rate_by_number_of_dates,15-19,3262,190,0.16534433671899043
+participant_match_rate_by_number_of_dates,20-22,3010,144,0.15271314333814334

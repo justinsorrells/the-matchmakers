@@ -1,0 +1,6 @@
+feature,mean_standardized_coefficient,minimum,maximum,fits_positive,fits_negative,odds_ratio_per_sd,note
+attractive,0.06406101835640651,0.04607672904701252,0.0874284906253816,21,0,1.0661574519521544,"association only; range is fold stability, not a confidence interval"
+sincere,-0.028550807353764664,-0.050948912622343905,0.017841278400532647,1,20,0.97185291561686,"association only; range is fold stability, not a confidence interval"
+intelligence,0.13107670593646298,0.09728300207911987,0.14924676688312394,21,0,1.1400552269619508,"association only; range is fold stability, not a confidence interval"
+funny,-0.032259974085482285,-0.043231165290756504,-0.0006068741469581721,0,21,0.9682548281923992,"association only; range is fold stability, not a confidence interval"
+ambition,-0.01805399763669116,-0.040137624241209986,0.020418257020587006,2,19,0.9821079994155429,"association only; range is fold stability, not a confidence interval"

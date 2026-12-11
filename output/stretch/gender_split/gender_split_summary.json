@@ -1,0 +1,181 @@
+{
+  "analysis": "stretch goal: gender split (exploratory, added after charter V5.2)",
+  "coefficients": [
+    {
+      "feature": "attractive",
+      "gender": "female",
+      "maximum": 0.15423259599889386,
+      "mean": 0.08757152235306624,
+      "minimum": 0.06818932409305305,
+      "outer_fits": 21
+    },
+    {
+      "feature": "attractive",
+      "gender": "male",
+      "maximum": 0.06481666315396663,
+      "mean": 0.022824069838138974,
+      "minimum": -0.007980742983354775,
+      "outer_fits": 21
+    },
+    {
+      "feature": "sincere",
+      "gender": "female",
+      "maximum": 0.026791524934667483,
+      "mean": -0.03847792810525153,
+      "minimum": -0.06170334781031921,
+      "outer_fits": 21
+    },
+    {
+      "feature": "sincere",
+      "gender": "male",
+      "maximum": 0.0007257281914032397,
+      "mean": -0.024227193415343354,
+      "minimum": -0.05357767120455515,
+      "outer_fits": 21
+    },
+    {
+      "feature": "intelligence",
+      "gender": "female",
+      "maximum": 0.0622909517975647,
+      "mean": 0.042262083047732504,
+      "minimum": 0.013435576654274426,
+      "outer_fits": 21
+    },
+    {
+      "feature": "intelligence",
+      "gender": "male",
+      "maximum": 0.27208519988443897,
+      "mean": 0.21342922309662815,
+      "minimum": 0.1590878624585435,
+      "outer_fits": 21
+    },
+    {
+      "feature": "funny",
+      "gender": "female",
+      "maximum": -0.003440769815574409,
+      "mean": -0.036898003850830995,
+      "minimum": -0.07755321521833983,
+      "outer_fits": 21
+    },
+    {
+      "feature": "funny",
+      "gender": "male",
+      "maximum": 0.005771902741025621,
+      "mean": -0.023246107053730196,
+      "minimum": -0.04056542904512551,
+      "outer_fits": 21
+    },
+    {
+      "feature": "ambition",
+      "gender": "female",
+      "maximum": -0.07302527676688694,
+      "mean": -0.10938939105888743,
+      "minimum": -0.14508797175396113,
+      "outer_fits": 21
+    },
+    {
+      "feature": "ambition",
+      "gender": "male",
+      "maximum": 0.1366404604948328,
+      "mean": 0.06874568606788556,
+      "minimum": 0.02944071833965501,
+      "outer_fits": 21
+    }
+  ],
+  "comparison": [
+    {
+      "description": "Women, women-only model",
+      "lower_95": -0.02092188849495246,
+      "mean_wave_roc_auc_minus_0_5": 0.016291588419350234,
+      "quantity": "female_specific",
+      "small_wave_sensitivity_mean": 0.01895765623171168,
+      "upper_95": 0.04933613497336337,
+      "waves_above_zero": 13
+    },
+    {
+      "description": "Men, men-only model",
+      "lower_95": -0.024835208067446383,
+      "mean_wave_roc_auc_minus_0_5": 0.020882125158307552,
+      "quantity": "male_specific",
+      "small_wave_sensitivity_mean": 0.03360581359469305,
+      "upper_95": 0.06812771914368053,
+      "waves_above_zero": 13
+    },
+    {
+      "description": "Women, pooled Milestone 3 model",
+      "lower_95": -0.021600614795518693,
+      "mean_wave_roc_auc_minus_0_5": 0.009008280029797039,
+      "quantity": "female_pooled",
+      "small_wave_sensitivity_mean": 0.008476234563837745,
+      "upper_95": 0.03661776058754484,
+      "waves_above_zero": 13
+    },
+    {
+      "description": "Men, pooled Milestone 3 model",
+      "lower_95": -0.026242433382150855,
+      "mean_wave_roc_auc_minus_0_5": 0.021282401756363954,
+      "quantity": "male_pooled",
+      "small_wave_sensitivity_mean": 0.03758995647624571,
+      "upper_95": 0.06865960476188535,
+      "waves_above_zero": 12
+    },
+    {
+      "description": "Women minus men, gender-specific models",
+      "lower_95": -0.054540110623001146,
+      "mean_wave_roc_auc_minus_0_5": -0.004590536738957316,
+      "quantity": "female_minus_male_specific",
+      "small_wave_sensitivity_mean": -0.014648157362981369,
+      "upper_95": 0.04185868299440697,
+      "waves_above_zero": 9
+    },
+    {
+      "description": "Women minus men, pooled model",
+      "lower_95": -0.06853420384410637,
+      "mean_wave_roc_auc_minus_0_5": -0.012274121726566915,
+      "quantity": "female_minus_male_pooled",
+      "small_wave_sensitivity_mean": -0.029113721912407964,
+      "upper_95": 0.04574570235667961,
+      "waves_above_zero": 11
+    },
+    {
+      "description": "Women: own model minus pooled model",
+      "lower_95": -0.038428197236558125,
+      "mean_wave_roc_auc_minus_0_5": 0.007283308389553193,
+      "quantity": "female_specific_minus_pooled",
+      "small_wave_sensitivity_mean": 0.010481421667873938,
+      "upper_95": 0.04660824615164864,
+      "waves_above_zero": 13
+    },
+    {
+      "description": "Men: own model minus pooled model",
+      "lower_95": -0.02655651411768558,
+      "mean_wave_roc_auc_minus_0_5": -0.00040027659805640434,
+      "quantity": "male_specific_minus_pooled",
+      "small_wave_sensitivity_mean": -0.003984142881552657,
+      "upper_95": 0.023171664829995164,
+      "waves_above_zero": 11
+    }
+  ],
+  "features": [
+    "attractive",
+    "sincere",
+    "intelligence",
+    "funny",
+    "ambition"
+  ],
+  "model": "Milestone 3 L2 logistic pipeline fitted separately within each gender",
+  "participants": {
+    "female": 268,
+    "male": 274
+  },
+  "resampling": {
+    "cluster": "whole wave; identical draws for all quantities",
+    "resamples": 10000,
+    "seed": 4623
+  },
+  "rows": {
+    "female": 4117,
+    "male": 4156
+  },
+  "validation": "leave-one-wave-out; inner GroupKFold(5) C tuning, smaller C wins ties"
+}
